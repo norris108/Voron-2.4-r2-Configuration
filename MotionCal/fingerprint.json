@@ -1,0 +1,173 @@
+{
+ "groups": {
+  "mechanics": "271fb427a6f66f06",
+  "drivers": "42d91b27ca9da07b",
+  "accelerometers": "71dc521c4358f0c1",
+  "motors": "44136fa355b3678a",
+  "input_shaper": "1b6fbff4aabe7ece"
+ },
+ "detail": {
+  "mechanics": {
+   "kinematics": "corexy",
+   "limits": {
+    "max_velocity": 700.0,
+    "max_accel": 10000.0,
+    "minimum_cruise_ratio": 0.5,
+    "square_corner_velocity": 5.0,
+    "max_z_velocity": 20.0
+   },
+   "axes": {
+    "x": {
+     "min": 0.0,
+     "max": 350.0
+    },
+    "y": {
+     "min": 0.0,
+     "max": 350.0
+    },
+    "z": {
+     "min": -5.0,
+     "max": 310.0
+    }
+   },
+   "steppers": {
+    "stepper_x": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 1.0,
+     "position_min": 0.0,
+     "position_max": 350.0,
+     "electrical_period_mm": 0.8
+    },
+    "stepper_y": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 1.0,
+     "position_min": 0.0,
+     "position_max": 350.0,
+     "electrical_period_mm": 0.8
+    },
+    "stepper_z": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 9.0,
+     "position_min": -5.0,
+     "position_max": 310.0,
+     "electrical_period_mm": 0.08888888888888889
+    },
+    "stepper_z1": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 9.0,
+     "position_min": 0.0,
+     "position_max": null,
+     "electrical_period_mm": 0.08888888888888889
+    },
+    "stepper_z2": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 9.0,
+     "position_min": 0.0,
+     "position_max": null,
+     "electrical_period_mm": 0.08888888888888889
+    },
+    "stepper_z3": {
+     "rotation_distance": 40.0,
+     "full_steps_per_rotation": 200,
+     "microsteps": 32,
+     "gear_ratio": 9.0,
+     "position_min": 0.0,
+     "position_max": null,
+     "electrical_period_mm": 0.08888888888888889
+    }
+   }
+  },
+  "drivers": {
+   "stepper_x": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {
+     "driver_sgthrs": "25"
+    },
+    "microsteps": 32
+   },
+   "stepper_y": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {
+     "driver_sgthrs": "55"
+    },
+    "microsteps": 32
+   },
+   "stepper_z": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {},
+    "microsteps": 32
+   },
+   "stepper_z1": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {},
+    "microsteps": 32
+   },
+   "stepper_z2": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {},
+    "microsteps": 32
+   },
+   "stepper_z3": {
+    "type": "tmc2209",
+    "run_current": 0.8,
+    "sense_resistor": 0.11,
+    "rref": null,
+    "interpolate": true,
+    "stealthchop_threshold": 0.0,
+    "fields": {},
+    "microsteps": 32
+   }
+  },
+  "accelerometers": [
+   {
+    "name": "adxl345",
+    "type": "adxl345",
+    "axes_map": "-x,-y,z"
+   }
+  ],
+  "motors": {},
+  "input_shaper": {
+   "damping_ratio_x": 0.167,
+   "damping_ratio_y": 0.115,
+   "shaper_freq_x": 46.8,
+   "shaper_freq_y": 35.4,
+   "shaper_type_x": "mzv",
+   "shaper_type_y": "mzv"
+  }
+ }
+}

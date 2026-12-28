@@ -1,0 +1,625 @@
+{
+ "run_id": "20261227-113931",
+ "version": "0.46.1",
+ "created": 1798371571.7959003,
+ "software_version": "v0.14.0-18-gf80637c29-dirty",
+ "klipper_path": "/home/pi/klipper",
+ "tests": [
+  "phase_verification"
+ ],
+ "discovery": {
+  "kinematics": "corexy",
+  "limits": {
+   "max_velocity": 700.0,
+   "max_accel": 10000.0,
+   "minimum_cruise_ratio": 0.5,
+   "square_corner_velocity": 5.0,
+   "max_z_velocity": 20.0
+  },
+  "axes": {
+   "x": {
+    "min": 0.0,
+    "max": 350.0
+   },
+   "y": {
+    "min": 0.0,
+    "max": 350.0
+   },
+   "z": {
+    "min": -5.0,
+    "max": 310.0
+   }
+  },
+  "steppers": {
+   "stepper_x": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 1.0,
+    "position_min": 0.0,
+    "position_max": 350.0,
+    "electrical_period_mm": 0.8,
+    "driver": {
+     "section": "tmc2209 stepper_x",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {
+      "driver_sgthrs": "25"
+     },
+     "coolstep_threshold": null
+    }
+   },
+   "stepper_y": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 1.0,
+    "position_min": 0.0,
+    "position_max": 350.0,
+    "electrical_period_mm": 0.8,
+    "driver": {
+     "section": "tmc2209 stepper_y",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {
+      "driver_sgthrs": "55"
+     },
+     "coolstep_threshold": null
+    }
+   },
+   "stepper_z": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 9.0,
+    "position_min": -5.0,
+    "position_max": 310.0,
+    "electrical_period_mm": 0.08888888888888889,
+    "driver": {
+     "section": "tmc2209 stepper_z",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {},
+     "coolstep_threshold": null
+    }
+   },
+   "stepper_z1": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 9.0,
+    "position_min": 0.0,
+    "position_max": null,
+    "electrical_period_mm": 0.08888888888888889,
+    "driver": {
+     "section": "tmc2209 stepper_z1",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {},
+     "coolstep_threshold": null
+    }
+   },
+   "stepper_z2": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 9.0,
+    "position_min": 0.0,
+    "position_max": null,
+    "electrical_period_mm": 0.08888888888888889,
+    "driver": {
+     "section": "tmc2209 stepper_z2",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {},
+     "coolstep_threshold": null
+    }
+   },
+   "stepper_z3": {
+    "rotation_distance": 40.0,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 9.0,
+    "position_min": 0.0,
+    "position_max": null,
+    "electrical_period_mm": 0.08888888888888889,
+    "driver": {
+     "section": "tmc2209 stepper_z3",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.8,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {},
+     "coolstep_threshold": null
+    }
+   }
+  },
+  "accelerometers": [
+   {
+    "name": "adxl345",
+    "type": "adxl345",
+    "axes_map": "-x,-y,z"
+   }
+  ],
+  "input_shaper": {
+   "damping_ratio_x": 0.085,
+   "damping_ratio_y": 0.118,
+   "shaper_freq_x": 59.4,
+   "shaper_freq_y": 44.2,
+   "shaper_type_x": "ei",
+   "shaper_type_y": "ei"
+  },
+  "resonance_tester": {
+   "accel_chip": "adxl345",
+   "probe_points": "\n175, 175, 20",
+   "max_smoothing": null
+  },
+  "leveling": [
+   "bed_mesh",
+   "quad_gantry_level"
+  ],
+  "fans": [
+   "controller_fan controller_fan",
+   "fan",
+   "heater_fan bed_fans",
+   "heater_fan hotend_fan",
+   "heater_fan iheater_fan"
+  ],
+  "heaters": [
+   "extruder",
+   "heater_bed",
+   "heater_generic iheater"
+  ],
+  "conflicts": [
+   {
+    "section": "autotune_tmc stepper_x",
+    "blocks": "driver"
+   },
+   {
+    "section": "autotune_tmc stepper_y",
+    "blocks": "driver"
+   },
+   {
+    "section": "autotune_tmc stepper_z",
+    "blocks": "driver"
+   },
+   {
+    "section": "autotune_tmc stepper_z1",
+    "blocks": "driver"
+   },
+   {
+    "section": "autotune_tmc stepper_z2",
+    "blocks": "driver"
+   },
+   {
+    "section": "autotune_tmc stepper_z3",
+    "blocks": "driver"
+   }
+  ],
+  "motors": {},
+  "extruders": {
+   "extruder": {
+    "kind": "extruder",
+    "rotation_distance": 22.43855421834,
+    "full_steps_per_rotation": 200,
+    "microsteps": 32,
+    "gear_ratio": 2.9411764705882355,
+    "mm_per_rev": 7.629108434235599,
+    "electrical_period_mm": 0.152582168684712,
+    "filament_diameter": 1.75,
+    "nozzle_diameter": 0.4,
+    "max_extrude_only_velocity": null,
+    "max_extrude_only_accel": null,
+    "driver": {
+     "section": "tmc2209 extruder",
+     "type": "tmc2209",
+     "caps": {
+      "section": "tmc2209",
+      "chips": [
+       "TMC2209",
+       "TMC2226"
+      ],
+      "interface": "uart",
+      "current_ref": "sense_resistor",
+      "stealthchop": true,
+      "interpolate": "any",
+      "coolstep": true,
+      "fullstep_switch": false,
+      "sine_table": false,
+      "tpfd": false,
+      "phase_correction": "reported",
+      "notes": [
+       "Step filter (multistep_filt) with dual-edge stepping acts above about 750 full steps/s; recorded in the fingerprint."
+      ],
+      "features": [
+       "shaper",
+       "belts",
+       "vibrations",
+       "driver_current",
+       "driver_chopper",
+       "phase_correction"
+      ]
+     },
+     "run_current": 0.6,
+     "hold_current": null,
+     "sense_resistor": 0.11,
+     "rref": null,
+     "interpolate": true,
+     "stealthchop_threshold": 0.0,
+     "fields": {}
+    }
+   }
+  },
+  "extruders_not_covered": [],
+  "extruder_motors": {},
+  "missing": [
+   "motor model for stepper_x ([motioncal_driver stepper_x] motor:)",
+   "motor model for stepper_y ([motioncal_driver stepper_y] motor:)"
+  ],
+  "warnings": []
+ },
+ "changes": {
+  "first_run": false,
+  "changed": [
+   "accelerometers"
+  ],
+  "diffs": [
+   {
+    "field": "",
+    "old": [],
+    "new": [
+     {
+      "name": "adxl345",
+      "type": "adxl345",
+      "axes_map": "-x,-y,z"
+     }
+    ],
+    "group": "accelerometers"
+   }
+  ],
+  "stale": [
+   "axes_map",
+   "belts",
+   "input_shaper",
+   "vibrations"
+  ],
+  "disable_phase_correction": false
+ },
+ "settings": {
+  "accel_per_hz": 100.0,
+  "hz_per_sec": 1.0,
+  "fmin": 5.0,
+  "fmax": 135.0,
+  "sweeping_accel": 400.0,
+  "sweeping_period": 0.0,
+  "survey_accel": 4000.0,
+  "survey_cruise_time": 0.6,
+  "phase_min_um": 0.1
+ },
+ "command": "MOTIONCAL_PHASE_VERIFY REPEATS=3 CONFIRM=1",
+ "warnings": [],
+ "done": [
+  "phase_verification"
+ ],
+ "errors": [],
+ "temps": {
+  "heater_bed": 24.6,
+  "Raspberry_Pi": 53.6,
+  "mcu": 32.7,
+  "_Chamber": 26.3,
+  "Chamber": 26.1,
+  "mmu": 32.0,
+  "iHeater": 23.7,
+  "_iHeater_Chamber": 25.9,
+  "extruder": 24.5
+ },
+ "preflight": {
+  "worst_s": 0.001,
+  "over_50ms": 0,
+  "over_100ms": 0,
+  "seconds": 2.0,
+  "longest": []
+ },
+ "center": [
+  175.0,
+  175.0,
+  20.0
+ ],
+ "phase": {
+  "coolstep": {
+   "stepper_x": {
+    "state": "idle",
+    "why": "on this driver CoolStep works only in StealthChop, and this motor runs in SpreadCycle",
+    "speed": null,
+    "speed_to": null,
+    "by": null,
+    "driver": "tmc2209",
+    "section": "tmc2209 stepper_x",
+    "fields": {
+     "semin": 2,
+     "tcoolthrs": 313,
+     "tpwmthrs": 1048575,
+     "en_spreadcycle": 1,
+     "seimin": 1,
+     "semax": 4,
+     "seup": 3,
+     "sedn": 2
+    },
+    "speeds_in": null,
+    "text": null
+   },
+   "stepper_y": {
+    "state": "idle",
+    "why": "on this driver CoolStep works only in StealthChop, and this motor runs in SpreadCycle",
+    "speed": null,
+    "speed_to": null,
+    "by": null,
+    "driver": "tmc2209",
+    "section": "tmc2209 stepper_y",
+    "fields": {
+     "semin": 2,
+     "tcoolthrs": 313,
+     "tpwmthrs": 1048575,
+     "en_spreadcycle": 1,
+     "seimin": 1,
+     "semax": 4,
+     "seup": 3,
+     "sedn": 2
+    },
+    "speeds_in": null,
+    "text": null
+   }
+  }
+ },
+ "finished": 1798372035.9545329,
+ "klipper_warnings": [
+  "Reactor 2016.783 busy for 0.104 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2021.924 busy for 0.088 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)', - 'LEDHelper._check_transmit.<locals>.reactor_cb (led.py:66)'",
+  "Reactor 2033.644 busy for 0.057 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)', - 'TMCErrorCheck._do_periodic_check (tmc.py:179)', - 'LEDHelper._check_transmit.<locals>.reactor_cb (led.py:66)'",
+  "Reactor 2039.532 busy for 0.094 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2044.758 busy for 0.083 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)', - 'TMCErrorCheck._do_periodic_check (tmc.py:179)'",
+  "Reactor 2047.614 busy for 0.076 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2058.247 busy for 0.165 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2058.350 busy for 0.092 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)', - 'TMCErrorCheck._do_periodic_check (tmc.py:179)', - 'BatchBulkHelper._proc_batch (bulk_sensor.py:70)'",
+  "Reactor 2058.433 busy for 0.073 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)', - 'TMCErrorCheck._do_periodic_check (tmc.py:179)', - 'LEDHelper._check_transmit.<locals>.reactor_cb (led.py:66)'",
+  "Reactor 2058.497 busy for 0.055 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2074.340 busy for 0.106 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2074.441 busy for 0.091 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2074.524 busy for 0.073 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2074.589 busy for 0.054 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2082.439 busy for 0.060 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2089.578 busy for 0.131 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2105.279 busy for 0.120 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2105.369 busy for 0.080 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2105.443 busy for 0.064 with: - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'",
+  "Reactor 2109.072 busy for 0.062 with: - 'SelectReactor._got_pipe_signal (reactor.py:204)', - 'ledFrameHandler._getFrames (mmu_led_effect.py:425)', - 'ledFrameHandler._getFrames (led_effect.py:233)', - 'WebAPI._ep_run.<locals>.<lambda> (webapi.py:633)'"
+ ],
+ "main_loop": {
+  "worst_s": 0.164,
+  "worst_moving_s": 0.164,
+  "over_100ms": 19,
+  "over_50ms": 49,
+  "longest": [
+   {
+    "s": 0.164,
+    "during": "stepper_x verification 14.5 mm/s, on (25/60)",
+    "in": "runner.py:304 _pass",
+    "moving": true
+   },
+   {
+    "s": 0.154,
+    "during": "stepper_y verification 14.5 mm/s, on (52/60)",
+    "in": "runner.py:304 _pass",
+    "moving": true
+   },
+   {
+    "s": 0.142,
+    "during": "stepper_y verification 10 mm/s, on (33/60)",
+    "in": "runner.py:304 _pass",
+    "moving": true
+   },
+   {
+    "s": 0.141,
+    "during": "stepper_y verification 10 mm/s, on (20/60)",
+    "in": "runner.py:304 _pass",
+    "moving": true
+   },
+   {
+    "s": 0.141,
+    "during": "stepper_x verification 10 mm/s, on (13/60)",
+    "in": "runner.py:304 _pass",
+    "moving": false
+   }
+  ]
+ }
+}

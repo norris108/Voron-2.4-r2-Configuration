@@ -1,0 +1,27 @@
+{
+ "checks": [
+  {
+   "time": 1798393190.694944,
+   "run": "20261227-173950",
+   "in_print": false,
+   "verdict": "shift",
+   "x": -0.1875,
+   "y": 0.4125,
+   "scatter_x": null,
+   "scatter_y": null,
+   "repeat": null,
+   "tolerance": 0.1,
+   "headline": "Position was lost: the toolhead stood X -0.19 mm, Y +0.41 mm away from where Klipper thought it was (homing was not repeated, so how well it repeats is not known).",
+   "cause": [
+    "stepper_x is off by 0.23 mm. That is neither a whole number of belt teeth nor of four full steps of the motor. Rule of thumb: something slipped by a free amount, for example a pulley with a loose set screw, or more than one thing happened.",
+    "stepper_y is off by 0.60 mm. That is neither a whole number of belt teeth nor of four full steps of the motor. Rule of thumb: something slipped by a free amount, for example a pulley with a loose set screw, or more than one thing happened."
+   ],
+   "next": [
+    "These are rules of thumb: the size of a shift fits a cause, it does not prove it. Homing has put the position right again, so the next print starts correct."
+   ],
+   "notes": [
+    "The check ended early: homing moved Z (it is at 0.00 mm, the check had lifted it to 5.00 mm). The toolhead was left where it stands."
+   ]
+  }
+ ]
+}

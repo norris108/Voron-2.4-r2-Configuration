@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>MotionCal run 20261227-121855</title><style>
+.ml{color-scheme:light;--bg:#ffffff;--ink:#171a1f;--ink2:#586170;--grid:#e3e7ed;
+--axis:#b4bcc8;--s1:#1f6fd6;--s2:#d9542b;--s3:#0e9f8e;--s4:#b47a00;--s5:#8a5bd6;--ok:#177a3c;
+--warn:#8f5a05;--bad:#c22f2e;--card:#f5f7fa;
+font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);
+background:var(--bg);max-width:1040px;margin:0 auto;padding:24px}
+@media (prefers-color-scheme:dark){.ml{color-scheme:dark;--bg:#14171c;--ink:#f2f4f7;
+--ink2:#9aa3af;--grid:#272d37;--axis:#4b5462;--s1:#4c9aff;--s2:#e8683d;--s3:#2bb5a3;
+--s4:#c49216;--s5:#a783ea;--ok:#3dbb6c;--warn:#dba13a;--bad:#f0706d;--card:#1b2028}}
+body{margin:0;background:var(--bg)}
+.ml h1{font-size:22px;margin:0 0 4px}.ml h2{font-size:18px;margin:32px 0 8px;
+border-bottom:1px solid var(--grid);padding-bottom:4px}.ml h3{font-size:15px;margin:18px 0 6px}
+.ml .sub{color:var(--ink2)}.ml table{border-collapse:collapse;margin:8px 0 12px;font-size:13px}
+.ml td,.ml th{padding:3px 10px 3px 0;text-align:right;border-bottom:1px solid var(--grid);
+white-space:nowrap}.ml th{color:var(--ink2);font-weight:600}
+.ml td:first-child,.ml th:first-child{text-align:left}
+.ml .card{background:var(--card);border-radius:8px;padding:10px 14px;margin:8px 0}
+.ml .ok{color:var(--ok)}.ml .warn{color:var(--warn)}.ml .bad{color:var(--bad)}
+.ml .hints{border-left:3px solid var(--warn);padding:4px 10px;margin:8px 0 12px}.ml .hints ul{margin:4px 0 2px 18px;padding:0}.ml .hints li{margin:2px 0}
+.ml svg text{fill:var(--ink2);font-size:11px}.ml svg .lbl{fill:var(--ink);font-size:12px}
+.ml details{margin:6px 0}.ml summary{cursor:pointer;color:var(--ink2)}
+.ml .legend span{display:inline-block;margin-right:14px;font-size:12px}
+.ml .legend i{display:inline-block;width:14px;height:3px;border-radius:2px;
+vertical-align:middle;margin-right:5px}
+.ml .wrap{overflow-x:auto}
+</style></head><body><main class='ml'><h1>MotionCal run 20261227-121855</h1><div class='sub'>2026-12-27 12:18 · MotionCal 0.46.1 · this run measured only; nothing on the printer was changed</div><h2>Summary</h2><div class='card'>Axes map (adxl345): current axes_map is right (confidence 87 %, noise Fine)</div><p class='sub'>Before the test, at rest, Klipper's loop was held up at most 0.00 s.</p><p class='sub'>Compared with earlier runs: axes from 20261227-111638.</p><h2>Axes map</h2><p><b class='ok'>adxl345</b>: current axes_map (-x,-y,z) is right</p><div class='wrap'><table><tr><th>Printer axis</th><th>reads on</th><th>confidence</th><th>peak velocity x/y/z mm/s</th></tr><tr><td>X</td><td>x</td><td>84 %</td><td>69.0 / 11.0 / -3.9</td></tr><tr><td>Y</td><td>y</td><td>90 %</td><td>4.2 / 74.7 / 7.6</td></tr><tr><td>Z</td><td>z</td><td>computed</td><td>12.0 / 12.0 / 12.0</td></tr></table></div><p class='sub'>Noise Fine (278 mm/s², 19 % of the test acceleration). </p><p class='sub' data-tilt>Mounting tilt against the printer&#x27;s axes: X 0.9° (± 2.5°), Y 2.4° (± 2.5°), Z 2.2° (worked out from X and Y). Every reading is within its ±: square as far as this test can tell. Read from the X and Y moves (speeding up against braking, out and back); gravity is not used, because a chip's own resting offset looks like tilt. The ± is the least the reading can be off (a toolhead that rocks while it speeds up and brakes reads as tilt), not a promise. This does not change the axes_map.</p><p class='sub'>Capture: <span class='ok'>healthy</span></p><h2>Printer</h2><p>corexy kinematics, max_velocity 700, max_accel 10000. Klipper v0.14.0-18-gf80637c29-dirty.</p><div class='wrap'><table><tr><th>Stepper</th><th>rotation_distance</th><th>microsteps</th><th>period mm</th><th>driver</th><th>run_current</th><th>mode</th><th>chopper</th></tr><tr><td>stepper_x</td><td>40.00</td><td>32</td><td>0.800</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr><tr><td>stepper_y</td><td>40.00</td><td>32</td><td>0.800</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr><tr><td>stepper_z</td><td>40.00</td><td>32</td><td>0.089</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr><tr><td>stepper_z1</td><td>40.00</td><td>32</td><td>0.089</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr><tr><td>stepper_z2</td><td>40.00</td><td>32</td><td>0.089</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr><tr><td>stepper_z3</td><td>40.00</td><td>32</td><td>0.089</td><td>tmc2209</td><td>0.80</td><td>spreadCycle</td><td>-</td></tr></table></div></main></body></html>

@@ -1,0 +1,8 @@
+{
+ "apifile": "/home/pi/printer_data/comms/klippy.sock",
+ "config_dir": "/home/pi/printer_data/config",
+ "data_dir": "/home/pi/printer_data/config/MotionCal",
+ "version": "0.46.1",
+ "klipper_path": "/home/pi/klipper",
+ "time": 1798373890.888407
+}
