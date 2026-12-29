@@ -68,7 +68,7 @@
      "interpolate": true,
      "stealthchop_threshold": 0.0,
      "fields": {
-      "driver_sgthrs": "25"
+      "driver_sgthrs": "103"
      },
      "coolstep_threshold": null
     }
@@ -118,7 +118,7 @@
      "interpolate": true,
      "stealthchop_threshold": 0.0,
      "fields": {
-      "driver_sgthrs": "55"
+      "driver_sgthrs": "93"
      },
      "coolstep_threshold": null
     }
@@ -316,26 +316,16 @@
     }
    }
   },
-  "accelerometers": [
-   {
-    "name": "adxl345",
-    "type": "adxl345",
-    "axes_map": "-x,-y,z"
-   }
-  ],
+  "accelerometers": [],
   "input_shaper": {
-   "damping_ratio_x": 0.167,
-   "damping_ratio_y": 0.115,
-   "shaper_freq_x": 46.8,
-   "shaper_freq_y": 35.4,
-   "shaper_type_x": "mzv",
+   "damping_ratio_x": 0.148,
+   "damping_ratio_y": 0.141,
+   "shaper_freq_x": 72.6,
+   "shaper_freq_y": 36.2,
+   "shaper_type_x": "2hump_ei",
    "shaper_type_y": "mzv"
   },
-  "resonance_tester": {
-   "accel_chip": "adxl345",
-   "probe_points": "\n175, 175, 20",
-   "max_smoothing": null
-  },
+  "resonance_tester": null,
   "leveling": [
    "bed_mesh",
    "quad_gantry_level"
@@ -436,58 +426,37 @@
   "extruder_motors": {},
   "missing": [
    "motor model for stepper_x ([motioncal_driver stepper_x] motor:)",
-   "motor model for stepper_y ([motioncal_driver stepper_y] motor:)"
+   "motor model for stepper_y ([motioncal_driver stepper_y] motor:)",
+   "accelerometer (no measurements possible)"
   ],
   "warnings": []
  },
  "changes": {
   "first_run": false,
   "changed": [
-   "input_shaper"
+   "accelerometers"
   ],
   "diffs": [
    {
-    "field": "damping_ratio_x",
-    "old": 0.085,
-    "new": 0.167,
-    "group": "input_shaper"
-   },
-   {
-    "field": "damping_ratio_y",
-    "old": 0.118,
-    "new": 0.115,
-    "group": "input_shaper"
-   },
-   {
-    "field": "shaper_freq_x",
-    "old": 59.4,
-    "new": 46.8,
-    "group": "input_shaper"
-   },
-   {
-    "field": "shaper_freq_y",
-    "old": 44.2,
-    "new": 35.4,
-    "group": "input_shaper"
-   },
-   {
-    "field": "shaper_type_x",
-    "old": "ei",
-    "new": "mzv",
-    "group": "input_shaper"
-   },
-   {
-    "field": "shaper_type_y",
-    "old": "ei",
-    "new": "mzv",
-    "group": "input_shaper"
+    "field": "",
+    "old": [
+     {
+      "name": "adxl345",
+      "type": "adxl345",
+      "axes_map": "-x,-y,z"
+     }
+    ],
+    "new": [],
+    "group": "accelerometers"
    }
   ],
   "stale": [
-   "phase_verify",
+   "axes_map",
+   "belts",
+   "input_shaper",
    "vibrations"
   ],
   "disable_phase_correction": false
  },
- "time": 1798373890.87215
+ "time": 1798467013.5410993
 }

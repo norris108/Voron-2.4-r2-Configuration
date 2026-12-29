@@ -1,0 +1,141 @@
+{
+ "run_id": "20261228-113942",
+ "analyzed": 1798458006.6967285,
+ "analysis_version": "0.46.1",
+ "accel": {},
+ "axes": {},
+ "shaper": {
+  "tests": [],
+  "error": null,
+  "agreement": {}
+ },
+ "belts": {},
+ "vibrations": {},
+ "motors": {},
+ "errors": [],
+ "belts_sensors": null,
+ "sweep_maps": {},
+ "experimental": {
+  "ringing": {
+   "x": {
+    "adxl345": {
+     "ringing_freq": 58.5,
+     "ringing_peaks": [
+      [
+       58.5,
+       1.0
+      ],
+      [
+       135.5,
+       0.15
+      ],
+      [
+       72.0,
+       0.13
+      ]
+     ],
+     "noise_rms": 39.98462480886807,
+     "window": [
+      0.04,
+      0.19
+     ],
+     "band_hz": [
+      15.0,
+      140.0
+     ],
+     "score": "band",
+     "settings": {
+      "accel": 10000.0,
+      "speed": 200.0,
+      "dist": 20.0,
+      "strokes": 10,
+      "rounds": 2,
+      "axes": {
+       "x": [
+        {
+         "name": "off",
+         "type": null,
+         "freq": 0.0
+        },
+        {
+         "name": "now",
+         "type": "mzv",
+         "freq": 46.2,
+         "damping": 0.165
+        }
+       ]
+      }
+     },
+     "rows": [
+      {
+       "config": {
+        "name": "off",
+        "type": null,
+        "freq": 0.0
+       },
+       "left_pct": 100.0,
+       "spread_pct": 2.4478736887810157,
+       "ringing_rms": 164.8929247179662,
+       "ringing_um": 1.821989290848444,
+       "bands_pct": [
+        10.478066042793909,
+        16.68578733195454,
+        88.03254107339885,
+        43.151666772860345
+       ],
+       "rounds": 2
+      },
+      {
+       "config": {
+        "name": "now",
+        "type": "mzv",
+        "freq": 46.2,
+        "damping": 0.165
+       },
+       "left_pct": 45.48583620557092,
+       "spread_pct": 2.6889362647956383,
+       "ringing_rms": 75.00292565178945,
+       "ringing_um": 1.1295412039502488,
+       "bands_pct": [
+        6.405625105711392,
+        9.158004770389534,
+        34.171040409989665,
+        27.863958947886104
+       ],
+       "rounds": 2
+      }
+     ],
+     "best": {
+      "name": "now",
+      "type": "mzv",
+      "freq": 46.2,
+      "damping": 0.165
+     }
+    }
+   }
+  },
+  "temps": {
+   "heater_bed": 24.3,
+   "Raspberry_Pi": 55.0,
+   "mcu": 31.9,
+   "_Chamber": 26.5,
+   "Chamber": 25.6,
+   "mmu": 32.0,
+   "iHeater": 23.5,
+   "_iHeater_Chamber": 24.7,
+   "extruder": 24.8
+  },
+  "tag": "cold"
+ },
+ "previous": {},
+ "tips": [],
+ "summary": [
+  "Driver stepper_x (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_y (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_z (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z1 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z2 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z3 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Ringing check X (adxl345): ringing left vs shaper off: now 45.5 %"
+ ]
+}

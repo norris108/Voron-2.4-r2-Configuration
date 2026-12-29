@@ -1,10 +1,10 @@
 {
  "groups": {
   "mechanics": "271fb427a6f66f06",
-  "drivers": "42d91b27ca9da07b",
-  "accelerometers": "71dc521c4358f0c1",
+  "drivers": "89ed9aff158fe2b7",
+  "accelerometers": "4f53cda18c2baa0c",
   "motors": "44136fa355b3678a",
-  "input_shaper": "1b6fbff4aabe7ece"
+  "input_shaper": "a5b34280548ba03b"
  },
  "detail": {
   "mechanics": {
@@ -96,7 +96,7 @@
     "interpolate": true,
     "stealthchop_threshold": 0.0,
     "fields": {
-     "driver_sgthrs": "25"
+     "driver_sgthrs": "103"
     },
     "microsteps": 32
    },
@@ -108,7 +108,7 @@
     "interpolate": true,
     "stealthchop_threshold": 0.0,
     "fields": {
-     "driver_sgthrs": "55"
+     "driver_sgthrs": "93"
     },
     "microsteps": 32
    },
@@ -153,20 +153,14 @@
     "microsteps": 32
    }
   },
-  "accelerometers": [
-   {
-    "name": "adxl345",
-    "type": "adxl345",
-    "axes_map": "-x,-y,z"
-   }
-  ],
+  "accelerometers": [],
   "motors": {},
   "input_shaper": {
-   "damping_ratio_x": 0.167,
-   "damping_ratio_y": 0.115,
-   "shaper_freq_x": 46.8,
-   "shaper_freq_y": 35.4,
-   "shaper_type_x": "mzv",
+   "damping_ratio_x": 0.148,
+   "damping_ratio_y": 0.141,
+   "shaper_freq_x": 72.6,
+   "shaper_freq_y": 36.2,
+   "shaper_type_x": "2hump_ei",
    "shaper_type_y": "mzv"
   }
  }

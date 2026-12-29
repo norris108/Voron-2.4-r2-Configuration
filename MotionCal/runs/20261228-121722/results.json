@@ -1,0 +1,339 @@
+{
+ "run_id": "20261228-121722",
+ "analyzed": 1798460262.3681693,
+ "analysis_version": "0.46.1",
+ "accel": {
+  "adxl345": {
+   "chip": "adxl345",
+   "stationary": {
+    "rate": 3148.2735993243778,
+    "max_gap_ms": 0.31800000579096377,
+    "samples": 2966,
+    "duration_s": 0.9417859999957727,
+    "mean": [
+     13.775916242953176,
+     144.9965087674553,
+     10380.206585113052
+    ],
+    "noise_rms": [
+     119.0731251507572,
+     153.94411174563368,
+     193.34359455069912
+    ],
+    "gravity": 10381.22837206886,
+    "gravity_ok": true,
+    "vertical_axis": "z"
+   },
+   "health": {
+    "notes": [],
+    "degraded": false,
+    "rate": 3144.6541746860457,
+    "gaps": 0,
+    "max_gap_ms": 0.31800000579096377,
+    "saturated": 0,
+    "gravity": 10383.049123148332
+   },
+   "motion": {
+    "gains": [
+     [
+      0.998912549101655,
+      0.008023470051889636
+     ],
+     [
+      0.006827416212332744,
+      1.0275364864597674
+     ],
+     [
+      -0.0005872794729876244,
+      -0.022808137490843775
+     ]
+    ],
+    "found": {
+     "x": {
+      "axis": "x",
+      "sign": 1,
+      "gain": 0.998912549101655
+     },
+     "y": {
+      "axis": "y",
+      "sign": 1,
+      "gain": 1.0275364864597674
+     }
+    },
+    "ok": true,
+    "seen": {
+     "x": true,
+     "y": true
+    }
+   },
+   "motion_health": {
+    "notes": [],
+    "degraded": false,
+    "rate": 3144.6541746860457,
+    "gaps": 0,
+    "max_gap_ms": 0.3189999988535419,
+    "saturated": 0
+   }
+  }
+ },
+ "axes": {
+  "adxl345": {
+   "signatures": {
+    "x": [
+     72.75322092507574,
+     11.030993485105393,
+     5.477707738366319
+    ],
+    "y": [
+     5.379187308799251,
+     72.73361970807105,
+     7.970781152644833
+    ],
+    "z": [
+     12.0,
+     12.0,
+     12.0
+    ]
+   },
+   "noise_rms": 281.52499992623774,
+   "noise_ratio": 0.18768333328415848,
+   "noise_verdict": "Fine",
+   "gravity": [
+    14.445891575459616,
+    143.64122412218538,
+    10390.286068598763
+   ],
+   "warnings": [],
+   "seen": [
+    "x",
+    "y"
+   ],
+   "seen_from": {
+    "x": 30.0,
+    "y": 30.0,
+    "z": 13.520519419240886
+   },
+   "result": "ok",
+   "found": {
+    "x": "x",
+    "y": "y",
+    "z": "z"
+   },
+   "computed": [
+    "z"
+   ],
+   "confidence": {
+    "x": 0.8483779364701177,
+    "y": 0.8904113230630217
+   },
+   "mean_confidence": 0.8693946297665698,
+   "current": "-x,-y,z",
+   "suggested": "-x,-y,z",
+   "change_needed": false,
+   "tilt": {
+    "axes": {
+     "x": {
+      "deg": 1.0603792622161894,
+      "uncertainty_deg": 2.5,
+      "noise_deg": 0.4799950436727541,
+      "spread_deg": 0.9599900873455082,
+      "readings": 2,
+      "onto": {
+       "y": 0.013522343928797106,
+       "z": 0.01263408925928973
+      },
+      "computed": false
+     },
+     "y": {
+      "deg": 1.5950488140299341,
+      "uncertainty_deg": 2.5,
+      "noise_deg": 0.7501956644554354,
+      "spread_deg": 1.5003913289108708,
+      "readings": 2,
+      "onto": {
+       "x": 0.005481107046720082,
+       "z": 0.027290273782408496
+      },
+      "computed": false
+     },
+     "z": {
+      "deg": 1.7358272108880195,
+      "uncertainty_deg": 2.5,
+      "spread_deg": null,
+      "readings": 0,
+      "onto": {},
+      "computed": true
+     }
+    },
+    "max_deg": 1.7358272108880195,
+    "worst_axis": "z",
+    "share": 0.027290273782408496,
+    "limit_deg": 5.739170477266787,
+    "limit_share": 0.1,
+    "floor_deg": 2.5,
+    "square": true,
+    "matters": false,
+    "note": null,
+    "text": "tilt against the printer's axes: X 1.1\u00b0 (\u00b1 2.5\u00b0), Y 1.6\u00b0 (\u00b1 2.5\u00b0), Z 1.7\u00b0 (worked out from X and Y)"
+   },
+   "health": {
+    "notes": [],
+    "degraded": false,
+    "rate": 3144.6541746860457,
+    "gaps": 0,
+    "max_gap_ms": 0.3189999988535419,
+    "saturated": 0
+   }
+  }
+ },
+ "shaper": {
+  "tests": [],
+  "error": null,
+  "agreement": {}
+ },
+ "belts": {},
+ "vibrations": {},
+ "motors": {},
+ "errors": [],
+ "belts_sensors": null,
+ "sweep_maps": {},
+ "experimental": {
+  "temps": {
+   "heater_bed": 24.7,
+   "Raspberry_Pi": 51.1,
+   "mcu": 31.8,
+   "_Chamber": 27.1,
+   "Chamber": 25.9,
+   "mmu": 31.6,
+   "iHeater": 23.8,
+   "_iHeater_Chamber": 24.8,
+   "extruder": 25.3
+  }
+ },
+ "previous": {
+  "axes": {
+   "run_id": "20261228-110349",
+   "data": {
+    "adxl345": {
+     "signatures": {
+      "x": [
+       78.1169620504789,
+       14.759010907206157,
+       11.45774255805531
+      ],
+      "y": [
+       14.262876298923945,
+       81.79295078073821,
+       11.158756226998422
+      ],
+      "z": [
+       12.0,
+       12.0,
+       12.0
+      ]
+     },
+     "noise_rms": 289.06335941065345,
+     "noise_ratio": 0.19270890627376897,
+     "noise_verdict": "Fine",
+     "gravity": [
+      20.11982279212181,
+      147.84546775555623,
+      10399.250117228814
+     ],
+     "warnings": [],
+     "seen": [
+      "x",
+      "y"
+     ],
+     "seen_from": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 14.079059097917742
+     },
+     "result": "ok",
+     "found": {
+      "x": "x",
+      "y": "y",
+      "z": "z"
+     },
+     "computed": [
+      "z"
+     ],
+     "confidence": {
+      "x": 0.8110652216906625,
+      "y": 0.8256221818288676
+     },
+     "mean_confidence": 0.818343701759765,
+     "current": "-x,-y,z",
+     "suggested": "-x,-y,z",
+     "change_needed": false,
+     "tilt": {
+      "axes": {
+       "x": {
+        "deg": 0.7534357413769931,
+        "uncertainty_deg": 2.5,
+        "noise_deg": 1.903784929337627,
+        "spread_deg": 3.807569858675254,
+        "readings": 2,
+        "onto": {
+         "y": 0.006364551626588801,
+         "z": 0.011506662855290539
+        },
+        "computed": false
+       },
+       "y": {
+        "deg": 3.3735771197752746,
+        "uncertainty_deg": 2.5,
+        "noise_deg": 1.0914111179929338,
+        "spread_deg": 2.1828222359858676,
+        "readings": 2,
+        "onto": {
+         "x": 0.0016407266935596523,
+         "z": 0.058823135190727835
+        },
+        "computed": false
+       },
+       "z": {
+        "deg": 3.432808913890815,
+        "uncertainty_deg": 2.5,
+        "spread_deg": null,
+        "readings": 0,
+        "onto": {},
+        "computed": true
+       }
+      },
+      "max_deg": 3.432808913890815,
+      "worst_axis": "z",
+      "share": 0.058823135190727835,
+      "limit_deg": 5.739170477266787,
+      "limit_share": 0.1,
+      "floor_deg": 2.5,
+      "square": false,
+      "matters": false,
+      "note": null,
+      "text": "tilt against the printer's axes: X 0.8\u00b0 (\u00b1 2.5\u00b0), Y 3.4\u00b0 (\u00b1 2.5\u00b0), Z 3.4\u00b0 (worked out from X and Y)"
+     },
+     "health": {
+      "notes": [],
+      "degraded": false,
+      "rate": 3154.574150638673,
+      "gaps": 0,
+      "max_gap_ms": 0.31800000579096377,
+      "saturated": 0
+     }
+    }
+   }
+  }
+ },
+ "tips": [],
+ "summary": [
+  "Driver stepper_x (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_y (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_z (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z1 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z2 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z3 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Accelerometer adxl345: 3148 samples/s, gravity 1.06 g, axes OK",
+  "Axes map (adxl345): current axes_map is right (confidence 87 %, noise Fine)"
+ ]
+}

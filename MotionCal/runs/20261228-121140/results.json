@@ -1,0 +1,987 @@
+{
+ "run_id": "20261228-121140",
+ "analyzed": 1798459982.9116008,
+ "analysis_version": "0.46.1",
+ "accel": {},
+ "axes": {},
+ "shaper": {
+  "tests": [],
+  "error": null,
+  "agreement": {}
+ },
+ "belts": {},
+ "vibrations": {},
+ "motors": {},
+ "errors": [],
+ "belts_sensors": null,
+ "sweep_maps": {},
+ "experimental": {
+  "stealth": {
+   "label": "",
+   "motors": {
+    "stepper_z": {
+     "section": "tmc2209 stepper_z",
+     "source": "TMC2209 datasheet rev. 1.09, sections 6.1 and 6.3.1",
+     "plan": {
+      "rpm": 134.16407864998737,
+      "speed": 9.938079899999064,
+      "cruise_mm": 13.333333333333334,
+      "cruise_fullsteps": 600.0,
+      "stroke_mm": 15.308641975308642,
+      "ramp_mm": 1.975308641975308,
+      "accel": 50.0,
+      "passes_min": 2,
+      "at1_hold": 0.362144,
+      "seconds_per_pass": 1.7391639824998366,
+      "fullstep_mm": 0.022222222222222223,
+      "rev_mm": 4.444444444444445,
+      "notes": []
+     },
+     "rounds": [
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 81,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 34,
+         "grad": 17,
+         "scale_sum": 78,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 78,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 84,
+         "scale_auto": 5
+        },
+        {
+         "ofs": 36,
+         "grad": 18,
+         "scale_sum": 78,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 76,
+         "scale_auto": -4
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 78,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 81,
+         "scale_auto": -2
+        }
+       ],
+       "settled": true,
+       "ofs": 33,
+       "grad": 18,
+       "condition": "ok",
+       "scale_auto_end": -2
+      },
+      {
+       "passes": 5,
+       "fullsteps": 3000.0,
+       "samples": [
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 81,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 33,
+         "grad": 17,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 78,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 81,
+         "scale_auto": 1
+        }
+       ],
+       "settled": true,
+       "ofs": 34,
+       "grad": 18,
+       "condition": "ok",
+       "scale_auto_end": 1
+      },
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 81,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 75,
+         "scale_auto": -6
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 34,
+         "grad": 18,
+         "scale_sum": 78,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 79,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 34,
+         "grad": 18,
+         "scale_sum": 78,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 79,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 17,
+         "scale_sum": 76,
+         "scale_auto": -4
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 79,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 79,
+         "scale_auto": 0
+        }
+       ],
+       "settled": true,
+       "ofs": 34,
+       "grad": 18,
+       "condition": "ok",
+       "scale_auto_end": 0
+      }
+     ],
+     "config": {
+      "pwm_ofs": 21,
+      "pwm_grad": 12
+     },
+     "irun": 25,
+     "run_current": 0.8,
+     "reset_works": true,
+     "moved_with": [
+      "stepper_z1",
+      "stepper_z2",
+      "stepper_z3"
+     ],
+     "notes": [
+      "the lowest current StealthChop can regulate was not checked: the motor's coil resistance is not known"
+     ],
+     "autotune": true,
+     "can_save": false,
+     "save_why": "TMC Autotune is set up for stepper_z and sets pwm_ofs and pwm_grad itself every time Klipper starts, so a saved value would be lost. Switch it off for this motor first",
+     "after": "Home Z and level the gantry again (for example QUAD_GANTRY_LEVEL or Z_TILT_ADJUST) before printing: each round started the drivers from their printer.cfg values, as after power-up, and one of several Z motors could have lost a step",
+     "result": {
+      "ok": true,
+      "pwm_ofs": 34,
+      "pwm_grad": 18,
+      "ofs_spread": 1,
+      "grad_spread": 0,
+      "rounds": 3,
+      "problems": []
+     }
+    },
+    "stepper_z1": {
+     "section": "tmc2209 stepper_z1",
+     "source": "TMC2209 datasheet rev. 1.09, sections 6.1 and 6.3.1",
+     "plan": {
+      "rpm": 134.16407864998737,
+      "speed": 9.938079899999064,
+      "cruise_mm": 13.333333333333334,
+      "cruise_fullsteps": 600.0,
+      "stroke_mm": 15.308641975308642,
+      "ramp_mm": 1.975308641975308,
+      "accel": 50.0,
+      "passes_min": 2,
+      "at1_hold": 0.362144,
+      "seconds_per_pass": 1.7391639824998366,
+      "fullstep_mm": 0.022222222222222223,
+      "rev_mm": 4.444444444444445,
+      "notes": []
+     },
+     "rounds": [
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 78,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 79,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 80,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 78,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 82,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 77,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 40,
+         "grad": 18,
+         "scale_sum": 82,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 36,
+         "grad": 17,
+         "scale_sum": 82,
+         "scale_auto": -2
+        }
+       ],
+       "settled": true,
+       "ofs": 36,
+       "grad": 17,
+       "condition": "ok",
+       "scale_auto_end": -2
+      },
+      {
+       "passes": 5,
+       "fullsteps": 3000.0,
+       "samples": [
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 36,
+         "grad": 17,
+         "scale_sum": 82,
+         "scale_auto": 2
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 86,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 18,
+         "scale_sum": 83,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 84,
+         "scale_auto": 0
+        }
+       ],
+       "settled": true,
+       "ofs": 36,
+       "grad": 18,
+       "condition": "ok",
+       "scale_auto_end": 0
+      },
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 75,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 40,
+         "grad": 18,
+         "scale_sum": 83,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 83,
+         "scale_auto": 5
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 40,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 18,
+         "scale_sum": 82,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 40,
+         "grad": 20,
+         "scale_sum": 75,
+         "scale_auto": -5
+        },
+        {
+         "ofs": 35,
+         "grad": 17,
+         "scale_sum": 77,
+         "scale_auto": -1
+        }
+       ],
+       "settled": false,
+       "ofs": 36,
+       "grad": 17,
+       "condition": "ok",
+       "scale_auto_end": -1
+      }
+     ],
+     "config": {
+      "pwm_ofs": 21,
+      "pwm_grad": 12
+     },
+     "irun": 25,
+     "run_current": 0.8,
+     "reset_works": true,
+     "moved_with": [
+      "stepper_z",
+      "stepper_z2",
+      "stepper_z3"
+     ],
+     "notes": [
+      "the lowest current StealthChop can regulate was not checked: the motor's coil resistance is not known"
+     ],
+     "autotune": true,
+     "can_save": false,
+     "save_why": "TMC Autotune is set up for stepper_z1 and sets pwm_ofs and pwm_grad itself every time Klipper starts, so a saved value would be lost. Switch it off for this motor first",
+     "after": "Home Z and level the gantry again (for example QUAD_GANTRY_LEVEL or Z_TILT_ADJUST) before printing: each round started the drivers from their printer.cfg values, as after power-up, and one of several Z motors could have lost a step",
+     "result": {
+      "ok": false,
+      "pwm_ofs": null,
+      "pwm_grad": null,
+      "ofs_spread": 0,
+      "grad_spread": 1,
+      "rounds": 3,
+      "problems": [
+       "the gradient was still changing at the end of round 3"
+      ]
+     }
+    },
+    "stepper_z2": {
+     "section": "tmc2209 stepper_z2",
+     "source": "TMC2209 datasheet rev. 1.09, sections 6.1 and 6.3.1",
+     "plan": {
+      "rpm": 134.16407864998737,
+      "speed": 9.938079899999064,
+      "cruise_mm": 13.333333333333334,
+      "cruise_fullsteps": 600.0,
+      "stroke_mm": 15.308641975308642,
+      "ramp_mm": 1.975308641975308,
+      "accel": 50.0,
+      "passes_min": 2,
+      "at1_hold": 0.362144,
+      "seconds_per_pass": 1.7391639824998366,
+      "fullstep_mm": 0.022222222222222223,
+      "rev_mm": 4.444444444444445,
+      "notes": []
+     },
+     "rounds": [
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 35,
+         "grad": 20,
+         "scale_sum": 82,
+         "scale_auto": 2
+        },
+        {
+         "ofs": 31,
+         "grad": 18,
+         "scale_sum": 82,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 82,
+         "scale_auto": 2
+        },
+        {
+         "ofs": 31,
+         "grad": 18,
+         "scale_sum": 83,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 35,
+         "grad": 21,
+         "scale_sum": 77,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 32,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 34,
+         "grad": 21,
+         "scale_sum": 76,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 32,
+         "grad": 19,
+         "scale_sum": 87,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 33,
+         "grad": 21,
+         "scale_sum": 77,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 32,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 4
+        }
+       ],
+       "settled": false,
+       "ofs": 32,
+       "grad": 19,
+       "condition": "ok",
+       "scale_auto_end": 4
+      },
+      {
+       "passes": 5,
+       "fullsteps": 3000.0,
+       "samples": [
+        {
+         "ofs": 35,
+         "grad": 20,
+         "scale_sum": 80,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 31,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 35,
+         "grad": 21,
+         "scale_sum": 80,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 31,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 33,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        }
+       ],
+       "settled": true,
+       "ofs": 32,
+       "grad": 19,
+       "condition": "ok",
+       "scale_auto_end": -3
+      },
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 33,
+         "grad": 21,
+         "scale_sum": 77,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 31,
+         "grad": 19,
+         "scale_sum": 81,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 35,
+         "grad": 20,
+         "scale_sum": 85,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 32,
+         "grad": 18,
+         "scale_sum": 84,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 34,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 32,
+         "grad": 19,
+         "scale_sum": 73,
+         "scale_auto": -4
+        },
+        {
+         "ofs": 35,
+         "grad": 20,
+         "scale_sum": 81,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 32,
+         "grad": 18,
+         "scale_sum": 77,
+         "scale_auto": -4
+        },
+        {
+         "ofs": 35,
+         "grad": 20,
+         "scale_sum": 83,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 31,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": -1
+        }
+       ],
+       "settled": true,
+       "ofs": 32,
+       "grad": 19,
+       "condition": "ok",
+       "scale_auto_end": -1
+      }
+     ],
+     "config": {
+      "pwm_ofs": 21,
+      "pwm_grad": 12
+     },
+     "irun": 25,
+     "run_current": 0.8,
+     "reset_works": true,
+     "moved_with": [
+      "stepper_z",
+      "stepper_z1",
+      "stepper_z3"
+     ],
+     "notes": [
+      "the lowest current StealthChop can regulate was not checked: the motor's coil resistance is not known"
+     ],
+     "autotune": true,
+     "can_save": false,
+     "save_why": "TMC Autotune is set up for stepper_z2 and sets pwm_ofs and pwm_grad itself every time Klipper starts, so a saved value would be lost. Switch it off for this motor first",
+     "after": "Home Z and level the gantry again (for example QUAD_GANTRY_LEVEL or Z_TILT_ADJUST) before printing: each round started the drivers from their printer.cfg values, as after power-up, and one of several Z motors could have lost a step",
+     "result": {
+      "ok": false,
+      "pwm_ofs": null,
+      "pwm_grad": null,
+      "ofs_spread": 0,
+      "grad_spread": 0,
+      "rounds": 3,
+      "problems": [
+       "the gradient was still changing at the end of round 1"
+      ]
+     }
+    },
+    "stepper_z3": {
+     "section": "tmc2209 stepper_z3",
+     "source": "TMC2209 datasheet rev. 1.09, sections 6.1 and 6.3.1",
+     "plan": {
+      "rpm": 134.16407864998737,
+      "speed": 9.938079899999064,
+      "cruise_mm": 13.333333333333334,
+      "cruise_fullsteps": 600.0,
+      "stroke_mm": 15.308641975308642,
+      "ramp_mm": 1.975308641975308,
+      "accel": 50.0,
+      "passes_min": 2,
+      "at1_hold": 0.362144,
+      "seconds_per_pass": 1.7391639824998366,
+      "fullstep_mm": 0.022222222222222223,
+      "rev_mm": 4.444444444444445,
+      "notes": []
+     },
+     "rounds": [
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 33,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 81,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 82,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 84,
+         "scale_auto": 5
+        },
+        {
+         "ofs": 33,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 81,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        }
+       ],
+       "settled": false,
+       "ofs": 36,
+       "grad": 20,
+       "condition": "ok",
+       "scale_auto_end": -3
+      },
+      {
+       "passes": 5,
+       "fullsteps": 3000.0,
+       "samples": [
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 79,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 33,
+         "grad": 19,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 84,
+         "scale_auto": 5
+        },
+        {
+         "ofs": 34,
+         "grad": 18,
+         "scale_sum": 80,
+         "scale_auto": -1
+        }
+       ],
+       "settled": true,
+       "ofs": 36,
+       "grad": 20,
+       "condition": "ok",
+       "scale_auto_end": -1
+      },
+      {
+       "passes": 10,
+       "fullsteps": 6000.0,
+       "samples": [
+        {
+         "ofs": 33,
+         "grad": 19,
+         "scale_sum": 82,
+         "scale_auto": 1
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 77,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 83,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -3
+        },
+        {
+         "ofs": 33,
+         "grad": 18,
+         "scale_sum": 85,
+         "scale_auto": 4
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 82,
+         "scale_auto": 3
+        },
+        {
+         "ofs": 34,
+         "grad": 18,
+         "scale_sum": 80,
+         "scale_auto": 0
+        },
+        {
+         "ofs": 36,
+         "grad": 20,
+         "scale_sum": 77,
+         "scale_auto": -2
+        },
+        {
+         "ofs": 33,
+         "grad": 19,
+         "scale_sum": 81,
+         "scale_auto": -1
+        },
+        {
+         "ofs": 36,
+         "grad": 19,
+         "scale_sum": 83,
+         "scale_auto": 3
+        }
+       ],
+       "settled": true,
+       "ofs": 37,
+       "grad": 19,
+       "condition": "ok",
+       "scale_auto_end": 3
+      }
+     ],
+     "config": {
+      "pwm_ofs": 21,
+      "pwm_grad": 12
+     },
+     "irun": 25,
+     "run_current": 0.8,
+     "reset_works": true,
+     "moved_with": [
+      "stepper_z",
+      "stepper_z1",
+      "stepper_z2"
+     ],
+     "notes": [
+      "the lowest current StealthChop can regulate was not checked: the motor's coil resistance is not known"
+     ],
+     "autotune": true,
+     "can_save": false,
+     "save_why": "TMC Autotune is set up for stepper_z3 and sets pwm_ofs and pwm_grad itself every time Klipper starts, so a saved value would be lost. Switch it off for this motor first",
+     "after": "Home Z and level the gantry again (for example QUAD_GANTRY_LEVEL or Z_TILT_ADJUST) before printing: each round started the drivers from their printer.cfg values, as after power-up, and one of several Z motors could have lost a step",
+     "result": {
+      "ok": false,
+      "pwm_ofs": null,
+      "pwm_grad": null,
+      "ofs_spread": 1,
+      "grad_spread": 1,
+      "rounds": 3,
+      "problems": [
+       "the gradient was still changing at the end of round 1"
+      ]
+     }
+    }
+   },
+   "skipped": {}
+  },
+  "temps": {
+   "heater_bed": 24.9,
+   "Raspberry_Pi": 52.1,
+   "mcu": 31.8,
+   "_Chamber": 27.0,
+   "Chamber": 25.9,
+   "mmu": 32.0,
+   "iHeater": 23.9,
+   "_iHeater_Chamber": 24.7,
+   "extruder": 25.3
+  },
+  "tag": "cold"
+ },
+ "previous": {},
+ "tips": [],
+ "summary": [
+  "Driver stepper_x (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_y (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_z (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z1 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z2 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z3 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "StealthChop tuning stepper_z: the driver settled on pwm_ofs 34, pwm_grad 18 (printer.cfg starts from 21 / 12)",
+  "StealthChop tuning stepper_z1: no value offered (the gradient was still changing at the end of round 3)",
+  "StealthChop tuning stepper_z2: no value offered (the gradient was still changing at the end of round 1)",
+  "StealthChop tuning stepper_z3: no value offered (the gradient was still changing at the end of round 1)",
+  "After StealthChop tuning: home Z and level the gantry again (for example QUAD_GANTRY_LEVEL or Z_TILT_ADJUST) before printing: each round started the drivers from their printer.cfg values, as after power-up, and one of several Z motors could have lost a step"
+ ]
+}

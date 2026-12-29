@@ -1,0 +1,722 @@
+{
+ "run_id": "20261228-140311",
+ "analyzed": 1798466885.1982436,
+ "analysis_version": "0.46.1",
+ "accel": {},
+ "axes": {},
+ "shaper": {
+  "tests": [],
+  "error": null,
+  "agreement": {}
+ },
+ "belts": {},
+ "vibrations": {},
+ "motors": {},
+ "errors": [],
+ "belts_sensors": null,
+ "sweep_maps": {},
+ "experimental": {
+  "homing": {
+   "y": {
+    "axis": "y",
+    "stepper": "stepper_y",
+    "section": "tmc2209 stepper_y",
+    "driver": "tmc2209",
+    "driver_stepper": "stepper_y",
+    "field": "sgthrs",
+    "field_name": "SGTHRS",
+    "option": "driver_sgthrs",
+    "lo": 0,
+    "hi": 255,
+    "more": 1,
+    "engine": "StallGuard4, measured in StealthChop (Klipper switches the driver to it for the homing move)",
+    "autotune": true,
+    "autotune_section": "autotune_tmc stepper_y",
+    "autotune_option": "sg4_thrs",
+    "corexy": true,
+    "original": 106,
+    "speed": 60.0,
+    "accel": 10000.0,
+    "distance": 60.0,
+    "start": 290.0,
+    "usual_distance": 60.0,
+    "park_axis": "x",
+    "park": 175.0,
+    "park_set": false,
+    "park_min": 0.0,
+    "park_max": 350.0,
+    "margin": 3.2,
+    "repeats": 3,
+    "pause": 2.0,
+    "period_mm": 0.8,
+    "margin_widened": false,
+    "brake_mm": 0.18,
+    "label": "",
+    "expect": {
+     "moves_typical": [
+      20,
+      84
+     ],
+     "moves_max": 160,
+     "minutes": [
+      2,
+      8
+     ],
+     "minutes_max": 14,
+     "seconds_per_move": 5.2,
+     "repeats": 3,
+     "text": "Expect 20 to 84 trial moves (what the real runs so far took), about 2 to 8 minutes with these settings. The test gives up after 160 moves (about 14 minutes) if no clear result comes out."
+    },
+    "driver_fields": {
+     "semin": 2,
+     "semax": 4,
+     "seimin": 1,
+     "tcoolthrs": 313,
+     "tpwmthrs": 1048575,
+     "en_spreadcycle": 1,
+     "mres": 3
+    },
+    "driver_clock": 12000000.0,
+    "coolstep": {
+     "state": "idle",
+     "why": "on this driver CoolStep works only in StealthChop, and this motor runs in SpreadCycle",
+     "speed": null,
+     "speed_to": null,
+     "by": "TMC autotune",
+     "semin": 2,
+     "affects_saving": false,
+     "text": "CoolStep is set for this motor (semin 2, by TMC autotune) but cannot act: on this driver CoolStep works only in StealthChop, and this motor runs in SpreadCycle.",
+     "source": "TMC2209 datasheet rev. 1.09, TCOOLTHRS register (section 5.2) and section 12.2"
+    },
+    "configured_speed": 60.0,
+    "speed_differs": false,
+    "not_offered": [
+     "the homing macro changes the motor current (homing_override), and the test ran at the current as it was. Test again with the current the macro sets (CURRENT=)",
+     "the homing macro changes the acceleration (homing_override, gcode_macro _attach_probe, gcode_macro _dock_probe), and the test ran at 10000 mm/s\u00b2. Test again with the acceleration the macro sets (ACCEL=)"
+    ],
+    "run_current": 0.7954951288348658,
+    "trials": [
+     {
+      "n": 1,
+      "value": 255,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "most sensitive value",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 2,
+      "value": 240,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 3,
+      "value": 225,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 4,
+      "value": 210,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 5,
+      "value": 195,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 6,
+      "value": 180,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 7,
+      "value": 165,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 8,
+      "value": 150,
+      "kind": "early",
+      "delta_mm": -58.05,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 9,
+      "value": 135,
+      "kind": "early",
+      "delta_mm": -57.7437,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 10,
+      "value": 120,
+      "kind": "wall",
+      "delta_mm": -0.1563,
+      "why": "upper edge, coarse",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 11,
+      "value": 127,
+      "kind": "wall",
+      "delta_mm": -0.0063,
+      "why": "upper edge",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 12,
+      "value": 131,
+      "kind": "early",
+      "delta_mm": -55.9875,
+      "why": "upper edge",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 13,
+      "value": 129,
+      "kind": "wall",
+      "delta_mm": -0.0063,
+      "why": "upper edge",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 14,
+      "value": 130,
+      "kind": "wall",
+      "delta_mm": 0.0,
+      "why": "upper edge",
+      "rel_mm": null,
+      "reference": false
+     },
+     {
+      "n": 15,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "upper edge, repeat",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 16,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": 0.0063,
+      "why": "upper edge, repeat",
+      "rel_mm": 0.0063,
+      "reference": false
+     },
+     {
+      "n": 17,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": 0.0,
+      "why": "upper edge, repeat",
+      "rel_mm": 0.0063,
+      "reference": false
+     },
+     {
+      "n": 18,
+      "value": 129,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "lower edge, coarse",
+      "rel_mm": 0.0,
+      "reference": false
+     },
+     {
+      "n": 19,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": 0.0063,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 20,
+      "value": 127,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "lower edge, coarse",
+      "rel_mm": -0.0063,
+      "reference": false
+     },
+     {
+      "n": 21,
+      "value": 123,
+      "kind": "end",
+      "delta_mm": 0.0,
+      "why": "lower edge, coarse",
+      "rel_mm": -0.0062,
+      "reference": false
+     },
+     {
+      "n": 22,
+      "value": 115,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "lower edge, coarse",
+      "rel_mm": -0.0125,
+      "reference": false
+     },
+     {
+      "n": 23,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 24,
+      "value": 99,
+      "kind": "end",
+      "delta_mm": 0.175,
+      "why": "lower edge, coarse",
+      "rel_mm": 0.175,
+      "reference": false
+     },
+     {
+      "n": 25,
+      "value": 67,
+      "kind": "late",
+      "delta_mm": 0.375,
+      "why": "lower edge, coarse",
+      "rel_mm": 0.55,
+      "reference": false
+     },
+     {
+      "n": 26,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5625,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 27,
+      "value": 83,
+      "kind": "end",
+      "delta_mm": 0.3563,
+      "why": "lower edge",
+      "rel_mm": 0.3563,
+      "reference": false
+     },
+     {
+      "n": 28,
+      "value": 75,
+      "kind": "end",
+      "delta_mm": -0.0062,
+      "why": "lower edge",
+      "rel_mm": 0.35,
+      "reference": false
+     },
+     {
+      "n": 29,
+      "value": 71,
+      "kind": "end",
+      "delta_mm": 0.0,
+      "why": "lower edge",
+      "rel_mm": 0.35,
+      "reference": false
+     },
+     {
+      "n": 30,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.3625,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 31,
+      "value": 69,
+      "kind": "end",
+      "delta_mm": 0.35,
+      "why": "lower edge",
+      "rel_mm": 0.35,
+      "reference": false
+     },
+     {
+      "n": 32,
+      "value": 68,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "lower edge",
+      "rel_mm": 0.3437,
+      "reference": false
+     },
+     {
+      "n": 33,
+      "value": 68,
+      "kind": "late",
+      "delta_mm": 0.1938,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.5375,
+      "reference": false
+     },
+     {
+      "n": 34,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5563,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 35,
+      "value": 69,
+      "kind": "end",
+      "delta_mm": 0.3563,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.3563,
+      "reference": false
+     },
+     {
+      "n": 36,
+      "value": 69,
+      "kind": "late",
+      "delta_mm": 0.1937,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.55,
+      "reference": false
+     },
+     {
+      "n": 37,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5625,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 38,
+      "value": 70,
+      "kind": "end",
+      "delta_mm": 0.3625,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.3625,
+      "reference": false
+     },
+     {
+      "n": 39,
+      "value": 70,
+      "kind": "late",
+      "delta_mm": 0.1812,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.5437,
+      "reference": false
+     },
+     {
+      "n": 40,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5562,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 41,
+      "value": 71,
+      "kind": "late",
+      "delta_mm": 0.5438,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.5438,
+      "reference": false
+     },
+     {
+      "n": 42,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5562,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 43,
+      "value": 72,
+      "kind": "end",
+      "delta_mm": 0.3625,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.3625,
+      "reference": false
+     },
+     {
+      "n": 44,
+      "value": 72,
+      "kind": "late",
+      "delta_mm": 0.1812,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.5438,
+      "reference": false
+     },
+     {
+      "n": 45,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.5562,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 46,
+      "value": 73,
+      "kind": "late",
+      "delta_mm": 0.5438,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.5438,
+      "reference": false
+     },
+     {
+      "n": 47,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.55,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 48,
+      "value": 74,
+      "kind": "end",
+      "delta_mm": 0.3563,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.3563,
+      "reference": false
+     },
+     {
+      "n": 49,
+      "value": 74,
+      "kind": "end",
+      "delta_mm": -0.0063,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.35,
+      "reference": false
+     },
+     {
+      "n": 50,
+      "value": 74,
+      "kind": "end",
+      "delta_mm": 0.0,
+      "why": "lower edge, repeat",
+      "rel_mm": 0.35,
+      "reference": false
+     },
+     {
+      "n": 51,
+      "value": 130,
+      "kind": "end",
+      "delta_mm": -0.3625,
+      "why": "reference",
+      "rel_mm": 0.0,
+      "reference": true
+     },
+     {
+      "n": 52,
+      "value": 93,
+      "kind": "end",
+      "delta_mm": 0.3687,
+      "why": "recommended value, repeat",
+      "rel_mm": 0.3687,
+      "reference": false
+     },
+     {
+      "n": 53,
+      "value": 93,
+      "kind": "end",
+      "delta_mm": -0.1938,
+      "why": "recommended value, repeat",
+      "rel_mm": 0.175,
+      "reference": false
+     },
+     {
+      "n": 54,
+      "value": 93,
+      "kind": "end",
+      "delta_mm": 0.0,
+      "why": "recommended value, repeat",
+      "rel_mm": 0.175,
+      "reference": false
+     }
+    ],
+    "notes": [],
+    "findings": [
+     {
+      "level": "ok",
+      "text": "[stepper_y] homing_retract_dist is 0, as it should be.",
+      "source": "Klipper documentation, TMC drivers, \"Sensorless Homing\""
+     },
+     {
+      "level": "ok",
+      "text": "The homing speed (60 mm/s) is 3.0 times Klipper's starting point of 20 mm/s (rotation_distance / 2). Klipper's documentation says a faster homing speed may widen the working window.",
+      "source": "Klipper documentation, TMC drivers, \"Sensorless Homing\""
+     },
+     {
+      "level": "note",
+      "text": "TMC autotune is set up for stepper_y. It sets the homing sensitivity again every time Klipper starts, from sg4_thrs in [autotune_tmc stepper_y]; a value in [tmc2209 stepper_y] alone would be lost. Use\u2026 writes both.",
+      "source": "TMC autotune's own README"
+     },
+     {
+      "level": "ok",
+      "text": "CoolStep is set for this motor (semin 2, by TMC autotune) but cannot act: on this driver CoolStep works only in StealthChop, and this motor runs in SpreadCycle.",
+      "source": "TMC2209 datasheet rev. 1.09, TCOOLTHRS register (section 5.2) and section 12.2",
+      "topic": "coolstep"
+     },
+     {
+      "level": "warn",
+      "text": "The homing macro changes the motor current (SET_TMC_CURRENT in homing_override). Give the test that current (CURRENT=): a result measured at another current is shown but not offered for use.",
+      "source": "printer.cfg"
+     },
+     {
+      "level": "warn",
+      "text": "The homing macro changes the acceleration (homing_override, gcode_macro _attach_probe, gcode_macro _dock_probe). Give the test that acceleration (ACCEL=): a result measured at another one is shown but not offered for use.",
+      "source": "printer.cfg"
+     },
+     {
+      "level": "note",
+      "text": "CoreXY: both motors move the toolhead on either axis, so X and Y are tuned one at a time with the other axis parked, and a change of current or speed on one motor means tuning both axes again.",
+      "source": "Klipper documentation, TMC drivers, \"Sensorless Homing\""
+     },
+     {
+      "level": "note",
+      "text": "A value fits the place the other axis was parked at: if your homing moves Y while X is near an end, tune Y with X parked there, or let your homing move X to the middle first.",
+      "source": "MotionCal's own advice"
+     }
+    ],
+    "current": "0.80 A (run current)",
+    "upper": 130,
+    "lower": 74,
+    "recommended": 93,
+    "width": 56,
+    "values": 57,
+    "status": "ok",
+    "repeat_mm": 0.1118,
+    "counts": {
+     "early": 10,
+     "wall": 4,
+     "end": 33,
+     "late": 7,
+     "none": 0
+    },
+    "rehomed": "Y and X",
+    "thermal": {
+     "bed": 25.2,
+     "chamber": 27.6,
+     "state": "cold",
+     "text": "This run was made with the printer cold (bed 25 \u00b0C, chamber 28 \u00b0C). Stall detection can shift as the motors and the frame warm up; repeat it after a long print and tag that run hot before you rely on a narrow or moderate window.",
+     "rule": "cold: bed below 40 \u00b0C and no chamber or enclosure sensor at 35 \u00b0C or more (MotionCal's own thresholds)",
+     "source": "Klipper documentation, TMC drivers, \"Sensorless Homing\": stall detection depends on the mechanical load, the motor current and the motor temperature"
+    },
+    "place": {
+     "near": 175.0,
+     "advice": "The value fits homing Y with X about there. If your homing leaves X somewhere else, tune with X at that position, or let your homing move X here first.",
+     "short_run": null,
+     "short": "X at 175, Y from 290",
+     "text": "Found with X parked at 175 (the middle of its travel); every trial move started at Y 290, 60 mm before the end."
+    },
+    "moves": 54,
+    "margins": {
+     "less": 19,
+     "more": 37
+    },
+    "beside": null,
+    "repeat_n": 3,
+    "repeat_range_mm": 0.1937,
+    "grade": "comfortable",
+    "verdict": "57 values work (74 to 130: both ends were found by search, the values between them were not each tried); the recommended one sits a third of the way up from the least sensitive of them, as Klipper's documentation advises. It has 19 counts of room on the less sensitive side and 37 counts on the more sensitive side.",
+    "bar": {
+     "n": 255,
+     "segments": [
+      {
+       "kind": "none",
+       "from": 0,
+       "to": 74
+      },
+      {
+       "kind": "end",
+       "from": 74,
+       "to": 130
+      },
+      {
+       "kind": "early",
+       "from": 130,
+       "to": 255
+      }
+     ],
+     "least": 0,
+     "most": 255,
+     "recommended": 93,
+     "original": 106
+    },
+    "headline": "Y: SGTHRS 93 recommended (works from 74 to 130, comfortable)"
+   }
+  },
+  "temps": {
+   "heater_bed": 25.2,
+   "Raspberry_Pi": 58.9,
+   "mcu": 31.9,
+   "_Chamber": 27.6,
+   "Chamber": 26.3,
+   "mmu": 30.8,
+   "iHeater": 24.3,
+   "_iHeater_Chamber": 25.3,
+   "extruder": 25.8
+  },
+  "tag": "cold"
+ },
+ "previous": {},
+ "tips": [],
+ "summary": [
+  "Driver stepper_x (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_y (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_z (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z1 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z2 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z3 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Sensorless homing Y: SGTHRS 93 recommended (works from 74 to 130, comfortable)"
+ ]
+}

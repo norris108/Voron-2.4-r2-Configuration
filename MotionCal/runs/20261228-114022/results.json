@@ -1,0 +1,264 @@
+{
+ "run_id": "20261228-114022",
+ "analyzed": 1798458069.5849864,
+ "analysis_version": "0.46.1",
+ "accel": {},
+ "axes": {},
+ "shaper": {
+  "tests": [],
+  "error": null,
+  "agreement": {}
+ },
+ "belts": {},
+ "vibrations": {},
+ "motors": {},
+ "errors": [],
+ "belts_sensors": null,
+ "sweep_maps": {},
+ "experimental": {
+  "ringing": {
+   "x": {
+    "adxl345": {
+     "ringing_freq": 58.5,
+     "ringing_peaks": [
+      [
+       58.5,
+       1.0
+      ],
+      [
+       72.0,
+       0.1
+      ],
+      [
+       136.5,
+       0.07
+      ]
+     ],
+     "noise_rms": 39.0145961922552,
+     "window": [
+      0.04,
+      0.19
+     ],
+     "band_hz": [
+      15.0,
+      140.0
+     ],
+     "score": "band",
+     "settings": {
+      "accel": 10000.0,
+      "speed": 200.0,
+      "dist": 20.0,
+      "strokes": 10,
+      "rounds": 2,
+      "axes": {
+       "x": [
+        {
+         "name": "off",
+         "type": null,
+         "freq": 0.0
+        },
+        {
+         "name": "now",
+         "type": "mzv",
+         "freq": 46.2,
+         "damping": 0.165
+        }
+       ],
+       "y": [
+        {
+         "name": "off",
+         "type": null,
+         "freq": 0.0
+        },
+        {
+         "name": "now",
+         "type": "mzv",
+         "freq": 35.4,
+         "damping": 0.114
+        }
+       ]
+      }
+     },
+     "rows": [
+      {
+       "config": {
+        "name": "off",
+        "type": null,
+        "freq": 0.0
+       },
+       "left_pct": 99.99999999999999,
+       "spread_pct": 2.1293829184030946,
+       "ringing_rms": 160.90253913647442,
+       "ringing_um": 1.818209354653085,
+       "bands_pct": [
+        10.633675948441352,
+        19.01084201919338,
+        90.4131212391382,
+        36.75568431333727
+       ],
+       "rounds": 2
+      },
+      {
+       "config": {
+        "name": "now",
+        "type": "mzv",
+        "freq": 46.2,
+        "damping": 0.165
+       },
+       "left_pct": 51.30213090514468,
+       "spread_pct": 0.48862568872811707,
+       "ringing_rms": 82.54643125749575,
+       "ringing_um": 0.8601060265492059,
+       "bands_pct": [
+        5.169385241519414,
+        7.802980017944056,
+        38.76368645986673,
+        32.27500900873728
+       ],
+       "rounds": 2
+      }
+     ],
+     "best": {
+      "name": "now",
+      "type": "mzv",
+      "freq": 46.2,
+      "damping": 0.165
+     }
+    }
+   },
+   "y": {
+    "adxl345": {
+     "ringing_freq": 83.0,
+     "ringing_peaks": [
+      [
+       83.0,
+       1.0
+      ],
+      [
+       58.5,
+       0.59
+      ],
+      [
+       37.0,
+       0.33
+      ]
+     ],
+     "noise_rms": 51.20902645312117,
+     "window": [
+      0.05,
+      0.2
+     ],
+     "band_hz": [
+      15.0,
+      140.0
+     ],
+     "score": "band",
+     "settings": {
+      "accel": 10000.0,
+      "speed": 200.0,
+      "dist": 20.0,
+      "strokes": 10,
+      "rounds": 2,
+      "axes": {
+       "x": [
+        {
+         "name": "off",
+         "type": null,
+         "freq": 0.0
+        },
+        {
+         "name": "now",
+         "type": "mzv",
+         "freq": 46.2,
+         "damping": 0.165
+        }
+       ],
+       "y": [
+        {
+         "name": "off",
+         "type": null,
+         "freq": 0.0
+        },
+        {
+         "name": "now",
+         "type": "mzv",
+         "freq": 35.4,
+         "damping": 0.114
+        }
+       ]
+      }
+     },
+     "rows": [
+      {
+       "config": {
+        "name": "off",
+        "type": null,
+        "freq": 0.0
+       },
+       "left_pct": 99.99999999999999,
+       "spread_pct": 15.057172108732942,
+       "ringing_rms": 172.80138086693185,
+       "ringing_um": 3.8054695849999822,
+       "bands_pct": [
+        33.90927421236407,
+        38.52864450744748,
+        59.99297310345004,
+        61.37220749670129
+       ],
+       "rounds": 2
+      },
+      {
+       "config": {
+        "name": "now",
+        "type": "mzv",
+        "freq": 35.4,
+        "damping": 0.114
+       },
+       "left_pct": 23.6477626803007,
+       "spread_pct": 0.6782294649649523,
+       "ringing_rms": 40.863660455694585,
+       "ringing_um": 2.9590429363997113,
+       "bands_pct": [
+        17.224489588396867,
+        2.1647579813091187,
+        13.402338405564477,
+        8.84447773178951
+       ],
+       "rounds": 2
+      }
+     ],
+     "best": {
+      "name": "now",
+      "type": "mzv",
+      "freq": 35.4,
+      "damping": 0.114
+     }
+    }
+   }
+  },
+  "temps": {
+   "heater_bed": 24.6,
+   "Raspberry_Pi": 56.5,
+   "mcu": 31.9,
+   "_Chamber": 26.5,
+   "Chamber": 25.7,
+   "mmu": 31.9,
+   "iHeater": 23.5,
+   "_iHeater_Chamber": 24.8,
+   "extruder": 24.8
+  },
+  "tag": "cold"
+ },
+ "previous": {},
+ "tips": [],
+ "summary": [
+  "Driver stepper_x (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_y (tmc2209): run_current 0.80 A, toff=1 hstrt=5 hend=3 tbl=1 mres=3",
+  "Driver stepper_z (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z1 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z2 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Driver stepper_z3 (tmc2209): run_current 0.80 A, toff=1 hstrt=2 hend=3 tbl=1 mres=3",
+  "Ringing check X (adxl345): ringing left vs shaper off: now 51.3 %",
+  "Ringing check Y (adxl345): ringing left vs shaper off: now 23.6 %"
+ ]
+}
