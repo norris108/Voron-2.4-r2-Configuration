@@ -433,30 +433,10 @@
  },
  "changes": {
   "first_run": false,
-  "changed": [
-   "accelerometers"
-  ],
-  "diffs": [
-   {
-    "field": "",
-    "old": [
-     {
-      "name": "adxl345",
-      "type": "adxl345",
-      "axes_map": "-x,-y,z"
-     }
-    ],
-    "new": [],
-    "group": "accelerometers"
-   }
-  ],
-  "stale": [
-   "axes_map",
-   "belts",
-   "input_shaper",
-   "vibrations"
-  ],
+  "changed": [],
+  "diffs": [],
+  "stale": [],
   "disable_phase_correction": false
  },
- "time": 1798467013.5410993
+ "time": 1798668034.055506
 }
